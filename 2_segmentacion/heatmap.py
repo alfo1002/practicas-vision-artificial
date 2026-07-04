@@ -1,3 +1,4 @@
+# https://github.com/platzi/computer-vision/blob/main/1__Procesamiento_de_Im%C3%A1genes_con%20_OpenCV/2__Procesamiento_con_OpenCV.ipynb
 video_path = "C:\\Users\\LENOVO\\practicas vision artificial\\2_segmentacion\\store-aisle-detection.mp4"
 
 #video_path = "/content/park_detection.avi"
